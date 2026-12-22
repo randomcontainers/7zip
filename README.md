@@ -147,7 +147,7 @@ Before compiling, the build checks the source tarball against the SHA-256 record
 
 ## Updates
 
-The project checks the releases of [ip7z/7zip](https://github.com/ip7z/7zip/releases), where 7-zip.org publishes its downloads, every 15 minutes. A release is picked up once it is 24 hours old. 7-Zip publishes no checksum files or signatures, so the source tarball is checked against the SHA-256 digest GitHub records for the release asset. The new version and the tarball's SHA-256 are then committed to `package.yml` and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built.
+The project checks the releases of [ip7z/7zip](https://github.com/ip7z/7zip/releases), where 7-zip.org publishes its downloads, several times a day. A release is picked up once it is 24 hours old. 7-Zip publishes no checksum files or signatures, so the source tarball is checked against the SHA-256 digest GitHub records for the release asset. The new version and the tarball's SHA-256 are then committed to `package.yml` and the images are rebuilt. Only the newest release is built; tags of older versions stay as they were last built.
 
 The images of the current version are also rebuilt when the Ubuntu or Alpine base image changes and at least every 7 days, so distro security fixes reach the current tags.
 
